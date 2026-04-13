@@ -1,0 +1,5 @@
+# This file intentionally left minimal — versions are declared directly
+# in build.gradle.kts for clarity in this reproduction project.
+[versions]
+[libraries]
+[plugins]
